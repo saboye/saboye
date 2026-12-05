@@ -16,14 +16,14 @@
 ---
 
 ## About Me
-
+<p align="justify">
 I am a **Software Development Engineer in Test (SDET)** with over **8 years of experience** in software development, quality engineering, and test automation. I hold three Master's degrees: an **M.S. in Data Science** from Bellevue University, an **M.S. in Computer Science** from The University of Iowa, and an **M.S. in Software Engineering** from HiLCoE School of Computer Science & Technology.
 
 My work focuses on architecting scalable, maintainable test automation frameworks using tools such as **Playwright**, **WebdriverIO**, **Cypress**, **Selenium**, **SeleniumBase**, **TestNG**, and **JUnit**. I champion software quality and accessibility best practices across functional, regression, API, and performance testing to catch defects early in the delivery lifecycle.
 
 As an **ISTQB-certified** engineer with a strong foundation in Agile methodologies, SQL, and data engineering, I partner closely with cross-functional teams to deliver reliable software. Outside of day-to-day engineering, I am an accessibility advocate and AI enthusiast who enjoys learning and sharing knowledge with the software testing community.
+</p >
 
----
 
 ## Tech Stack
 
